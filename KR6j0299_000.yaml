@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0299/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 七星如意輪祕密要經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1091.xml
+    old_id: T20n1091
+hash: sha256:655724ae23f3ae5761a33386b72eded82895868b192fd3769b73d2d9de373830
