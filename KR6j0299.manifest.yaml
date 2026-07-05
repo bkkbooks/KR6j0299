@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0299_000.yaml, hash: 'sha256:655724ae23f3ae5761a33386b72eded82895868b192fd3769b73d2d9de373830'}
-  - {seq: 1, filename: KR6j0299_001.yaml, hash: 'sha256:f9ce48d0301cd8593de8ffd04ed1b7a6382f93a4931278917a9268b06267f65f'}
+  - {seq: 1, filename: KR6j0299_001.yaml, hash: 'sha256:970ad1e92fbb02bbf2c5520a56b5006c1c11efaeaf8005e42ac951b76b0a2468'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0299_001.markers.yaml, hash: 'sha256:0fc57f37765cce453affd7fea942bd84766c660a538da90df9a71df9dd2eeb0e'}
+  - {seq: 0, role: markers, filename: assets/KR6j0299_000.markers.yaml, hash: 'sha256:836bee1551b4b4e27510c133ee73d76b9dfa317bd1095578e914d6a272420cb0'}
+  - {seq: 1, role: markers, filename: assets/KR6j0299_001.markers.yaml, hash: 'sha256:b4a420dbfb0915eafdebe3e1838caf4c58328de33868ee1892ad344c44fa4593'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 七星如意輪祕密要經
   type: juan
   level: 1
-hash: sha256:436ca71c11ff8367d028fd78bf0d80b2a5526064356a33eedc44985188554ca6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:786022d1a5931f4a889f36067b483ce5d39bbf0ae3fb2d656982885beb5b5778
